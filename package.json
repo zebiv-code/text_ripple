@@ -1,0 +1,15 @@
+{
+    "name": "text-ripple",
+    "version": "1.0.0",
+    "description": "Interactive water ripple effect on beautifully typeset Alice in Wonderland text",
+    "author": "Bill Heyman <bill@heyman.ai>",
+    "license": "MIT",
+    "homepage": "https://zebiv.com/text-ripple/",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/zebiv-code/text_ripple"
+    },
+    "scripts": {
+        "start": "npx serve web -l 3000"
+    }
+}

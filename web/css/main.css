@@ -1,0 +1,19 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #f5f0e8;
+    cursor: default;
+}
+
+#ripple-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
